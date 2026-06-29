@@ -1,0 +1,43 @@
+Computer Science Fundamentals - Revision Notes
+
+TCP Three-Way Handshake
+Before two computers exchange data over the internet using TCP, they must
+establish a reliable connection through a process called the three-way
+handshake. First, the client sends a SYN (synchronize) packet to the server to
+request a connection and shares its initial sequence number. Second, the server
+replies with a SYN-ACK packet, acknowledging the client's request and sending
+its own sequence number. Third, the client sends back an ACK (acknowledge)
+packet to confirm. After these three steps, the connection is established and
+data transfer can begin. This handshake ensures both sides are ready and agree
+on sequence numbers, which makes TCP reliable.
+
+Process States in an Operating System
+A process in an operating system moves through several states during its
+lifetime. When a process is created it enters the NEW state. It then moves to
+the READY state where it waits in a queue for CPU time. When the scheduler
+selects it, the process moves to the RUNNING state and the CPU executes its
+instructions. A running process may move to the WAITING state if it needs to
+wait for input or output to complete; once the I/O is done it returns to READY.
+If a running process finishes execution it moves to the TERMINATED state. Only
+one process can be in the RUNNING state on a single CPU core at a time.
+
+Object-Oriented Programming - Inheritance
+Inheritance is a core principle of object-oriented programming that lets a new
+class reuse the properties and methods of an existing class. The existing class
+is called the parent or base class, and the new class is called the child or
+derived class. For example, a base class Animal might define properties like
+name and methods like eat(). A child class Dog can inherit from Animal and
+automatically gain name and eat(), while adding its own method bark(). Another
+child class Cat can also inherit from Animal and add meow(). Inheritance
+promotes code reuse and models real-world "is-a" relationships, such as "a Dog
+is an Animal."
+
+Binary Search
+Binary search is an efficient algorithm for finding a target value in a SORTED
+array. It works by repeatedly dividing the search range in half. Start by
+looking at the middle element of the array. If it equals the target, the search
+is done. If the target is smaller than the middle element, repeat the search on
+the left half; if larger, repeat on the right half. Each step halves the number
+of remaining elements, giving binary search a time complexity of O(log n). This
+is far faster than linear search, which checks every element one by one with
+O(n) complexity. Binary search only works if the data is already sorted.

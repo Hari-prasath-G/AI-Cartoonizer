@@ -1,0 +1,29 @@
+Operating Systems - Process Synchronization Notes
+
+Semaphore
+A semaphore is a synchronization mechanism used to control access to a shared
+resource in a concurrent system such as a multitasking operating system. It is
+an integer variable that is accessed only through two atomic operations: wait()
+(also called P) which decrements the value, and signal() (also called V) which
+increments it. A binary semaphore can be 0 or 1 and acts like a lock, while a
+counting semaphore can take a range of values to manage a pool of resources.
+Semaphores prevent race conditions by ensuring that only a permitted number of
+processes enter a critical section at a time.
+
+Deadlock
+A deadlock is a situation in which a set of processes are blocked because each
+process is holding a resource and waiting for another resource held by another
+process in the set. Four conditions must hold simultaneously for a deadlock to
+occur: mutual exclusion, hold and wait, no preemption, and circular wait. If any
+one of these conditions is prevented, deadlock cannot occur. Operating systems
+handle deadlocks through prevention, avoidance (e.g. Banker's algorithm),
+detection, and recovery.
+
+Database Normalization
+Normalization is the process of organizing data in a database to reduce
+redundancy and improve data integrity. It divides larger tables into smaller,
+well-structured tables and defines relationships between them. The common normal
+forms are First Normal Form (1NF) which removes repeating groups, Second Normal
+Form (2NF) which removes partial dependencies, and Third Normal Form (3NF) which
+removes transitive dependencies. Normalization makes the database easier to
+maintain and avoids update, insert, and delete anomalies.
